@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Belle Miette — little moments, freshly baked. Discover cakes, pastries, cookies and more.">
+  <title>Belle Miette — A Little Piece of Sweet Happiness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/products.js"></script><script defer src="js/app.js"></script>
+</head>
+<body data-page="home">
+  <div class="announcement-bar">A little sweetness, delivered with love <span>✿</span> Free delivery on orders above ₹999</div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Belle Miette home"><span class="brand__flower">✿</span><span>Belle Miette<small>BAKED WITH LOVE</small></span></a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" data-main-nav aria-label="Main navigation">
+        <a class="is-current" href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About us</a><a href="index.html#contact">Contact</a>
+      </nav>
+      <a class="header-cart" href="cart.html" aria-label="Shopping bag"><span class="bag-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 8.5h14l1 12H4l1-12Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M8.5 9V6.5a3.5 3.5 0 0 1 7 0V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span><span>Bag</span><b data-cart-count>0</b></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-decor hero-decor--one"></div><div class="hero-decor hero-decor--two"></div>
+      <div class="hero-copy">
+        <p class="eyebrow eyebrow--spaced"><span></span> A BOUTIQUE LITTLE BAKERY <span></span></p>
+        <h1>A Little Piece of<br><em>Sweet Happiness.</em></h1>
+        <p class="hero-description">Freshly baked with love, made to sweeten your everyday moments.</p>
+        <div class="hero-actions"><a class="button button--primary" href="shop.html">Explore our menu <span>↗</span></a><a class="button button--text" href="shop.html">Order now <span>→</span></a></div>
+        <div class="hero-note"><span class="hero-note__line"></span><span>Small batches. Fresh beginnings. Happy little bites.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-frame"><img src="assets/blueberry-cheesecake-hero.png" alt="A slice of blueberry cheesecake with fresh blueberries on a soft pink plate"></div>
+        <div class="hero-sticker"><span>made with</span><strong>♡</strong><span>every day</span></div>
+        <div class="hero-caption"><span>01 / 03</span><span>THE SWEETEST THINGS</span></div>
+      </div>
+    </section>
+
+    <section class="promise-strip">
+      <div><span>✧</span> Freshly baked daily</div><i></i><div><span>♡</span> Made with real ingredients</div><i></i><div><span>✿</span> Packed with love</div>
+    </section>
+
+    <section class="section section--products">
+      <div class="section-heading"><div><p class="eyebrow">A FEW LITTLE FAVOURITES</p><h2>Loved at first <em>bite.</em></h2></div><a class="link-arrow" href="shop.html">Shop all treats <span>↗</span></a></div>
+      <div class="product-grid product-grid--home" data-home-products></div>
+    </section>
+
+    <section class="category-section">
+      <div class="section-heading section-heading--center"><p class="eyebrow">SOMETHING FOR EVERY CRAVING</p><h2>Find your kind of <em>lovely.</em></h2><p>From little afternoon treats to cakes made for celebrating.</p></div>
+      <div class="category-grid">
+        <a class="category-card category-card--pink" href="shop.html?category=Cakes"><img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=850&q=85" alt="Pink frosted cake" loading="lazy"><span class="category-card__number">01</span><span class="category-card__title">Cakes <b>↗</b></span></a>
+        <a class="category-card category-card--blue" href="shop.html?category=Cupcakes"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=850&q=85" alt="Vanilla cupcakes" loading="lazy"><span class="category-card__number">02</span><span class="category-card__title">Cupcakes <b>↗</b></span></a>
+        <a class="category-card category-card--cream" href="shop.html?category=Cookies"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=850&q=85" alt="Freshly baked cookies" loading="lazy"><span class="category-card__number">03</span><span class="category-card__title">Cookies <b>↗</b></span></a>
+        <a class="category-card category-card--lavender" href="shop.html?category=Pastries"><img src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=850&q=85" alt="Chocolate pastry" loading="lazy"><span class="category-card__number">04</span><span class="category-card__title">Pastries <b>↗</b></span></a>
+        <a class="category-card category-card--blue" href="shop.html?category=Breads"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=850&q=85" alt="Rustic fresh bread" loading="lazy"><span class="category-card__number">05</span><span class="category-card__title">Breads <b>↗</b></span></a>
+      </div>
+    </section>
+
+    <section class="story-preview">
+      <div class="story-preview__image"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1200&q=85" alt="Freshly baked golden croissants" loading="lazy"><span class="image-note">A little joy, baked fresh.</span></div>
+      <div class="story-preview__copy"><p class="eyebrow">A LITTLE ABOUT US</p><h2>Good things take time.<br><em>Great bakes take love.</em></h2><p>At Belle Miette, we believe the loveliest moments are often the simplest: a warm pastry, a shared slice of cake, or a sweet surprise left at someone’s door.</p><p>Every batch is thoughtfully made, with honest ingredients and a whole lot of heart.</p><a class="button button--outline" href="about.html">Our little story <span>↗</span></a></div>
+    </section>
+
+    <section class="testimonial-section">
+      <div class="testimonial-flower">✿</div><p class="eyebrow">KIND WORDS, SWEET PEOPLE</p><h2>Made sweeter by <em>you.</em></h2>
+      <blockquote>“The prettiest cake I’ve ever ordered, and somehow it tasted even better than it looked. Every little detail felt special.”</blockquote>
+      <div class="review-stars">★★★★★</div><p class="review-name">Aanya M. <span>· Happy customer</span></p>
+    </section>
+
+    <section class="instagram-section">
+      <div class="section-heading"><div><p class="eyebrow">A PEEK INTO OUR LITTLE WORLD</p><h2>Sweet moments on <em>Instagram.</em></h2></div><a class="link-arrow" href="https://www.instagram.com/" target="_blank" rel="noreferrer">Follow along <span>↗</span></a></div>
+      <div class="instagram-grid">
+        <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=650&q=85" alt="Colourful French macarons" loading="lazy"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=650&q=85" alt="Chocolate brownies" loading="lazy"><img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=650&q=85" alt="Cinnamon rolls" loading="lazy"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=650&q=85" alt="Freshly baked cookies" loading="lazy">
+      </div>
+    </section>
+
+    <section class="newsletter-section"><div class="newsletter-flower">✧</div><p class="eyebrow">A SWEET NOTE FROM US</p><h2>A little love in<br><em>your inbox.</em></h2><p>New bakes, special treats and lovely little surprises. No crumbs, just the good stuff.</p><form class="newsletter-form" data-newsletter-form><label class="sr-only" for="newsletter-email">Your email address</label><input id="newsletter-email" type="email" placeholder="Your email address" required><button type="submit" aria-label="Subscribe to newsletter">Join us ↗</button></form><p class="form-message" data-newsletter-message aria-live="polite"></p></section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-main"><div class="footer-brand"><a class="brand brand--footer" href="index.html"><span class="brand__flower">✿</span><span>Belle Miette<small>BAKED WITH LOVE</small></span></a><p>Little moments, freshly baked.<br>Made to make your day sweeter.</p></div><div class="footer-column"><h3>Explore</h3><a href="shop.html">Our menu</a><a href="about.html">Our story</a><a href="cart.html">Your bag</a></div><div class="footer-column"><h3>Say hello</h3><a href="mailto:bonjour@bellemiette.in">bonjour@bellemiette.in</a><a href="tel:+919876543210">+91 98765 43210</a><span>Pune, Maharashtra, India</span></div><div class="footer-column"><h3>Follow along</h3><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.pinterest.com/" target="_blank" rel="noreferrer">Pinterest ↗</a></div></div>
+    <div class="footer-bottom"><span>© <span data-current-year>2026</span> Belle Miette. Made with love & a little flour.</span><span>Privacy · Terms</span><span>Bon appétit ♡</span></div>
+  </footer>
+</body>
+</html>
